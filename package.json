@@ -70,7 +70,7 @@
     "@vitest/ui": "^3.0.9",
     "changelogen": "^0.6.1",
     "cspell": "8.18.1",
-    "eslint": "^9.23.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-prettier": "^5.2.5",
     "prettier": "^3.5.3",
     "simple-git-hooks": "^2.12.1",
